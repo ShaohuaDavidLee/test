@@ -2,4 +2,4 @@
 
 这是一个演示仓库。
 
-用于实验、验证流程，或展示示例内容，不承载正式业务。
+用于实验 Cloudflare Workers 静态部署流程。页面在 `public/`，配置见 `wrangler.toml`。
